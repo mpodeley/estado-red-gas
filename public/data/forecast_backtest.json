@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T20:44:13+00:00",
+  "generated_at": "2026-11-29T21:06:01+00:00",
   "source": "rolling train/predict on ENARGAS RDS",
   "source_date": null,
   "data": {
@@ -13,11 +13,6 @@
           "n": 0
         },
         "series": [
-          {
-            "fecha": "2026-09-30",
-            "actual": null,
-            "predicted": 42.17
-          },
           {
             "fecha": "2026-10-01",
             "actual": null,
@@ -312,6 +307,11 @@
             "fecha": "2026-11-28",
             "actual": null,
             "predicted": 15.13
+          },
+          {
+            "fecha": "2026-11-29",
+            "actual": null,
+            "predicted": 12.45
           }
         ]
       },
@@ -322,11 +322,6 @@
           "n": 0
         },
         "series": [
-          {
-            "fecha": "2026-09-30",
-            "actual": null,
-            "predicted": 31.32
-          },
           {
             "fecha": "2026-10-01",
             "actual": null,
@@ -621,21 +616,21 @@
             "fecha": "2026-11-28",
             "actual": null,
             "predicted": 49.3
+          },
+          {
+            "fecha": "2026-11-29",
+            "actual": null,
+            "predicted": 47.15
           }
         ]
       },
       "demanda_total": {
         "metrics": {
-          "mae": 15.92,
-          "mape": 15.09,
+          "mae": 15.65,
+          "mape": 14.87,
           "n": 60
         },
         "series": [
-          {
-            "fecha": "2026-09-30",
-            "actual": 120.3,
-            "predicted": 138.89
-          },
           {
             "fecha": "2026-10-01",
             "actual": 119.1,
@@ -930,6 +925,11 @@
             "fecha": "2026-11-28",
             "actual": 94.8,
             "predicted": 104.63
+          },
+          {
+            "fecha": "2026-11-29",
+            "actual": 96.6,
+            "predicted": 98.6
           }
         ]
       }

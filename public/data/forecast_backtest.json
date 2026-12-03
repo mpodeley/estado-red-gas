@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T11:28:50+00:00",
+  "generated_at": "2026-12-03T15:27:01+00:00",
   "source": "rolling train/predict on ENARGAS RDS",
   "source_date": null,
   "data": {
@@ -13,16 +13,6 @@
           "n": 0
         },
         "series": [
-          {
-            "fecha": "2026-10-03",
-            "actual": null,
-            "predicted": 26.95
-          },
-          {
-            "fecha": "2026-10-04",
-            "actual": null,
-            "predicted": 27.94
-          },
           {
             "fecha": "2026-10-05",
             "actual": null,
@@ -312,6 +302,16 @@
             "fecha": "2026-12-01",
             "actual": null,
             "predicted": 18.84
+          },
+          {
+            "fecha": "2026-12-02",
+            "actual": null,
+            "predicted": 19.93
+          },
+          {
+            "fecha": "2026-12-03",
+            "actual": null,
+            "predicted": 25.19
           }
         ]
       },
@@ -322,16 +322,6 @@
           "n": 0
         },
         "series": [
-          {
-            "fecha": "2026-10-03",
-            "actual": null,
-            "predicted": 29.84
-          },
-          {
-            "fecha": "2026-10-04",
-            "actual": null,
-            "predicted": 29.03
-          },
           {
             "fecha": "2026-10-05",
             "actual": null,
@@ -621,26 +611,26 @@
             "fecha": "2026-12-01",
             "actual": null,
             "predicted": 49.63
+          },
+          {
+            "fecha": "2026-12-02",
+            "actual": null,
+            "predicted": 42.3
+          },
+          {
+            "fecha": "2026-12-03",
+            "actual": null,
+            "predicted": 38.45
           }
         ]
       },
       "demanda_total": {
         "metrics": {
-          "mae": 15.09,
-          "mape": 14.39,
+          "mae": 15.34,
+          "mape": 14.63,
           "n": 60
         },
         "series": [
-          {
-            "fecha": "2026-10-03",
-            "actual": 110.6,
-            "predicted": 126.87
-          },
-          {
-            "fecha": "2026-10-04",
-            "actual": 101.2,
-            "predicted": 118.06
-          },
           {
             "fecha": "2026-10-05",
             "actual": 112.9,
@@ -930,6 +920,16 @@
             "fecha": "2026-12-01",
             "actual": 114.1,
             "predicted": 116.97
+          },
+          {
+            "fecha": "2026-12-02",
+            "actual": 107.6,
+            "predicted": 128.37
+          },
+          {
+            "fecha": "2026-12-03",
+            "actual": 104.5,
+            "predicted": 131.94
           }
         ]
       }

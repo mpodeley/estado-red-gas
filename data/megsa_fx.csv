@@ -1,2 +1,2 @@
 ﻿currency,currencyName,currentPrice,currentPeriod,previousPrice,previousPeriod,nominalDifference,percentageDifference,lastUpdated,marketType,displayName
-USD,Dolar U.S.A,1640.0,2026-12-01T17:00:00,1640.0,2026-12-01T15:02:00,0.0,0.0,2026-12-01T17:00:10.6525038,Dollar,DOLAR
+USD,Dolar BNA,1645.0,2026-12-03T11:10:00,1640.0,2026-12-02T17:01:00,5.0,0.3048780487804878,2026-12-03T12:00:01.2309185,Dollar,DOLAR

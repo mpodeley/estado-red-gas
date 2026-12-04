@@ -1,6 +1,6 @@
 ﻿tipo,texto
-daily,"Temperatura promedio en Buenos Aires: 17 C (min 10.0, max 24.0)."
-daily,Demanda total del sistema: 104.5 MMm3/dia (baja de 3.1 MMm3/d vs dia anterior).
+daily,"Temperatura promedio en Buenos Aires: 22 C (min 14.0, max 30.0)."
+daily,Demanda total del sistema: 95.5 MMm3/dia (baja de 9.0 MMm3/d vs dia anterior).
 weekly,Pronostico de temperatura para los proximos 7 dias: rango 16-28 C (promedio 23.0 C).
 weekly,Demanda total estimada para la semana: 110-123 MMm3/dia.
 weekly,Demanda prioritaria estimada: 17-25 MMm3/dia.

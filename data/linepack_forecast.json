@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T21:04:02+00:00",
+  "generated_at": "2026-12-06T21:04:41+00:00",
   "source": "Reversión a la media del nivel (k por backtest)",
   "source_date": "2026-12-04",
   "data": {
@@ -12,99 +12,104 @@
       {
         "fecha": "2026-12-05",
         "linepack_tgn_est": 135.5,
-        "temp_prom": 25.5,
         "linepack_tgs_est": 232.19
       },
       {
         "fecha": "2026-12-06",
-        "linepack_total_est": 373.51,
-        "temp_prom": 23.8,
         "linepack_tgn_est": 135.61,
+        "temp_prom": 25.1,
         "linepack_tgs_est": 231.98
       },
       {
         "fecha": "2026-12-07",
-        "linepack_total_est": 372.98,
+        "linepack_total_est": 379.88,
         "temp_prom": 25.9,
         "linepack_tgn_est": 135.71,
         "linepack_tgs_est": 231.8
       },
       {
         "fecha": "2026-12-08",
-        "linepack_total_est": 372.5,
-        "temp_prom": 22.1,
+        "linepack_total_est": 378.96,
+        "temp_prom": 22.9,
         "linepack_tgn_est": 135.79,
         "linepack_tgs_est": 231.65
       },
       {
         "fecha": "2026-12-09",
-        "linepack_total_est": 372.07,
-        "temp_prom": 21.6,
+        "linepack_total_est": 378.13,
+        "temp_prom": 22.1,
         "linepack_tgn_est": 135.86,
         "linepack_tgs_est": 231.52
       },
       {
         "fecha": "2026-12-10",
-        "linepack_total_est": 371.68,
-        "temp_prom": 23.3,
+        "linepack_total_est": 377.38,
+        "temp_prom": 23.2,
         "linepack_tgn_est": 135.92,
         "linepack_tgs_est": 231.41
       },
       {
         "fecha": "2026-12-11",
-        "linepack_total_est": 371.33,
-        "temp_prom": 22.6,
+        "linepack_total_est": 376.71,
+        "temp_prom": 25.4,
         "linepack_tgn_est": 135.97,
         "linepack_tgs_est": 231.32
       },
       {
         "fecha": "2026-12-12",
-        "linepack_total_est": 371.02,
-        "temp_prom": 21.1,
+        "linepack_total_est": 376.11,
+        "temp_prom": 25.2,
         "linepack_tgn_est": 136.01,
         "linepack_tgs_est": 231.24
       },
       {
         "fecha": "2026-12-13",
-        "linepack_total_est": 370.74,
-        "temp_prom": 20.8,
+        "linepack_total_est": 375.57,
+        "temp_prom": 26.0,
         "linepack_tgn_est": 136.05,
         "linepack_tgs_est": 231.17
       },
       {
         "fecha": "2026-12-14",
-        "linepack_total_est": 370.49,
-        "temp_prom": 17.8,
+        "linepack_total_est": 375.08,
+        "temp_prom": 22.9,
         "linepack_tgn_est": 136.08,
         "linepack_tgs_est": 231.11
       },
       {
         "fecha": "2026-12-15",
-        "linepack_total_est": 370.26,
-        "temp_prom": 17.0,
+        "linepack_total_est": 374.64,
+        "temp_prom": 21.8,
         "linepack_tgn_est": 136.11,
         "linepack_tgs_est": 231.06
       },
       {
         "fecha": "2026-12-16",
-        "linepack_total_est": 370.05,
-        "temp_prom": 17.4,
+        "linepack_total_est": 374.24,
+        "temp_prom": 26.1,
         "linepack_tgn_est": 136.13,
         "linepack_tgs_est": 231.02
       },
       {
         "fecha": "2026-12-17",
-        "linepack_total_est": 369.87,
-        "temp_prom": 21.3,
+        "linepack_total_est": 373.88,
+        "temp_prom": 28.4,
         "linepack_tgn_est": 136.15,
         "linepack_tgs_est": 230.99
       },
       {
         "fecha": "2026-12-18",
-        "linepack_total_est": 369.7,
-        "temp_prom": 24.4,
+        "linepack_total_est": 373.56,
+        "temp_prom": 29.9,
         "linepack_tgn_est": 136.16,
         "linepack_tgs_est": 230.96
+      },
+      {
+        "fecha": "2026-12-19",
+        "linepack_total_est": 373.27,
+        "temp_prom": 26.6,
+        "linepack_tgn_est": 136.17,
+        "linepack_tgs_est": 230.94
       }
     ],
     "model": {
@@ -118,7 +123,7 @@
         "tgs": 0.15
       },
       "target_recent_mean": {
-        "total": 368.2,
+        "total": 370.66,
         "tgn": 136.25,
         "tgs": 230.8
       }
@@ -126,18 +131,18 @@
     "backtest": {
       "total": {
         "k": 0.1,
-        "score": 10.615,
+        "score": 10.678,
         "mae_by_horizon": {
-          "1": 5.51,
-          "3": 10.14,
-          "7": 12.61,
-          "14": 14.2
+          "1": 5.57,
+          "3": 9.94,
+          "7": 12.69,
+          "14": 14.51
         },
         "persistence_mae": {
-          "1": 5.45,
-          "3": 10.26,
-          "7": 13.09,
-          "14": 16.38
+          "1": 5.47,
+          "3": 9.98,
+          "7": 12.98,
+          "14": 16.79
         }
       },
       "tgn": {
@@ -175,8 +180,8 @@
     },
     "anchor": {
       "total": {
-        "fecha": "2026-12-05",
-        "level": 374.1
+        "fecha": "2026-12-06",
+        "level": 380.9
       },
       "tgn": {
         "fecha": "2026-12-03",

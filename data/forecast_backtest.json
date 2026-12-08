@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T21:04:41+00:00",
+  "generated_at": "2026-12-08T02:45:53+00:00",
   "source": "rolling train/predict on ENARGAS RDS",
   "source_date": null,
   "data": {
@@ -14,304 +14,304 @@
         },
         "series": [
           {
-            "fecha": "2026-10-08",
-            "actual": null,
-            "predicted": 41.63
-          },
-          {
             "fecha": "2026-10-09",
             "actual": null,
-            "predicted": 51.33
+            "predicted": 52.66
           },
           {
             "fecha": "2026-10-10",
             "actual": null,
-            "predicted": 48.22
+            "predicted": 48.08
           },
           {
             "fecha": "2026-10-11",
             "actual": null,
-            "predicted": 43.52
+            "predicted": 42.59
           },
           {
             "fecha": "2026-10-12",
             "actual": null,
-            "predicted": 42.34
+            "predicted": 42.28
           },
           {
             "fecha": "2026-10-13",
             "actual": null,
-            "predicted": 40.54
+            "predicted": 40.76
           },
           {
             "fecha": "2026-10-14",
             "actual": null,
-            "predicted": 40.9
+            "predicted": 39.23
           },
           {
             "fecha": "2026-10-15",
             "actual": null,
-            "predicted": 41.63
+            "predicted": 40.06
           },
           {
             "fecha": "2026-10-16",
             "actual": null,
-            "predicted": 43.23
+            "predicted": 44.27
           },
           {
             "fecha": "2026-10-17",
             "actual": null,
-            "predicted": 47.18
+            "predicted": 46.42
           },
           {
             "fecha": "2026-10-18",
             "actual": null,
-            "predicted": 43.64
+            "predicted": 42.43
           },
           {
             "fecha": "2026-10-19",
             "actual": null,
-            "predicted": 40.97
+            "predicted": 40.05
           },
           {
             "fecha": "2026-10-20",
             "actual": null,
-            "predicted": 30.7
+            "predicted": 29.3
           },
           {
             "fecha": "2026-10-21",
             "actual": null,
-            "predicted": 22.97
+            "predicted": 25.73
           },
           {
             "fecha": "2026-10-22",
             "actual": null,
-            "predicted": 19.55
+            "predicted": 23.86
           },
           {
             "fecha": "2026-10-23",
             "actual": null,
-            "predicted": 22.89
+            "predicted": 28.58
           },
           {
             "fecha": "2026-10-24",
             "actual": null,
-            "predicted": 37.69
+            "predicted": 38.01
           },
           {
             "fecha": "2026-10-25",
             "actual": null,
-            "predicted": 39.13
+            "predicted": 37.16
           },
           {
             "fecha": "2026-10-26",
             "actual": null,
-            "predicted": 38.29
+            "predicted": 37.83
           },
           {
             "fecha": "2026-10-27",
             "actual": null,
-            "predicted": 31.66
+            "predicted": 30.81
           },
           {
             "fecha": "2026-10-28",
             "actual": null,
-            "predicted": 23.38
+            "predicted": 23.44
           },
           {
             "fecha": "2026-10-29",
             "actual": null,
-            "predicted": 19.47
+            "predicted": 19.27
           },
           {
             "fecha": "2026-10-30",
             "actual": null,
-            "predicted": 19.56
+            "predicted": 19.21
           },
           {
             "fecha": "2026-10-31",
             "actual": null,
-            "predicted": 15.55
+            "predicted": 14.85
           },
           {
             "fecha": "2026-11-01",
             "actual": null,
-            "predicted": 13.23
+            "predicted": 12.55
           },
           {
             "fecha": "2026-11-02",
             "actual": null,
-            "predicted": 17.39
+            "predicted": 17.31
           },
           {
             "fecha": "2026-11-03",
             "actual": null,
-            "predicted": 19.13
+            "predicted": 19.21
           },
           {
             "fecha": "2026-11-04",
             "actual": null,
-            "predicted": 20.27
+            "predicted": 20.81
           },
           {
             "fecha": "2026-11-05",
             "actual": null,
-            "predicted": 19.32
+            "predicted": 19.07
           },
           {
             "fecha": "2026-11-06",
             "actual": null,
-            "predicted": 19.18
+            "predicted": 20.68
           },
           {
             "fecha": "2026-11-07",
             "actual": null,
-            "predicted": 28.33
+            "predicted": 29.88
           },
           {
             "fecha": "2026-11-08",
             "actual": null,
-            "predicted": 18.79
+            "predicted": 17.11
           },
           {
             "fecha": "2026-11-09",
             "actual": null,
-            "predicted": 17.16
+            "predicted": 17.07
           },
           {
             "fecha": "2026-11-10",
             "actual": null,
-            "predicted": 18.98
+            "predicted": 19.06
           },
           {
             "fecha": "2026-11-11",
             "actual": null,
-            "predicted": 20.02
+            "predicted": 19.83
           },
           {
             "fecha": "2026-11-12",
             "actual": null,
-            "predicted": 19.2
+            "predicted": 19.01
           },
           {
             "fecha": "2026-11-13",
             "actual": null,
-            "predicted": 19.35
+            "predicted": 19.09
           },
           {
             "fecha": "2026-11-14",
             "actual": null,
-            "predicted": 15.32
+            "predicted": 14.64
           },
           {
             "fecha": "2026-11-15",
             "actual": null,
-            "predicted": 12.71
+            "predicted": 12.01
           },
           {
             "fecha": "2026-11-16",
             "actual": null,
-            "predicted": 16.95
+            "predicted": 16.85
           },
           {
             "fecha": "2026-11-17",
             "actual": null,
-            "predicted": 18.83
+            "predicted": 18.91
           },
           {
             "fecha": "2026-11-18",
             "actual": null,
-            "predicted": 19.92
+            "predicted": 19.72
           },
           {
             "fecha": "2026-11-19",
             "actual": null,
-            "predicted": 19.06
+            "predicted": 18.86
           },
           {
             "fecha": "2026-11-20",
             "actual": null,
-            "predicted": 19.32
+            "predicted": 19.06
           },
           {
             "fecha": "2026-11-21",
             "actual": null,
-            "predicted": 15.25
+            "predicted": 14.53
           },
           {
             "fecha": "2026-11-22",
             "actual": null,
-            "predicted": 12.55
+            "predicted": 11.82
           },
           {
             "fecha": "2026-11-23",
             "actual": null,
-            "predicted": 16.79
+            "predicted": 16.68
           },
           {
             "fecha": "2026-11-24",
             "actual": null,
-            "predicted": 18.76
+            "predicted": 18.83
           },
           {
             "fecha": "2026-11-25",
             "actual": null,
-            "predicted": 19.8
+            "predicted": 19.59
           },
           {
             "fecha": "2026-11-26",
             "actual": null,
-            "predicted": 18.95
+            "predicted": 18.74
           },
           {
             "fecha": "2026-11-27",
             "actual": null,
-            "predicted": 19.3
+            "predicted": 19.01
           },
           {
             "fecha": "2026-11-28",
             "actual": null,
-            "predicted": 15.13
+            "predicted": 14.39
           },
           {
             "fecha": "2026-11-29",
             "actual": null,
-            "predicted": 12.45
+            "predicted": 11.69
           },
           {
             "fecha": "2026-11-30",
             "actual": null,
-            "predicted": 16.8
+            "predicted": 16.68
           },
           {
             "fecha": "2026-12-01",
             "actual": null,
-            "predicted": 18.84
+            "predicted": 18.91
           },
           {
             "fecha": "2026-12-02",
             "actual": null,
-            "predicted": 19.93
+            "predicted": 19.71
           },
           {
             "fecha": "2026-12-03",
             "actual": null,
-            "predicted": 25.19
+            "predicted": 24.66
           },
           {
             "fecha": "2026-12-04",
             "actual": null,
-            "predicted": 19.3
+            "predicted": 19.01
           },
           {
             "fecha": "2026-12-05",
             "actual": null,
-            "predicted": 15.0
+            "predicted": 14.23
           },
           {
             "fecha": "2026-12-06",
             "actual": null,
-            "predicted": 12.25
+            "predicted": 11.46
+          },
+          {
+            "fecha": "2026-12-07",
+            "actual": null,
+            "predicted": 16.59
           }
         ]
       },
@@ -322,11 +322,6 @@
           "n": 0
         },
         "series": [
-          {
-            "fecha": "2026-10-08",
-            "actual": null,
-            "predicted": 35.88
-          },
           {
             "fecha": "2026-10-09",
             "actual": null,
@@ -621,21 +616,21 @@
             "fecha": "2026-12-06",
             "actual": null,
             "predicted": 41.91
+          },
+          {
+            "fecha": "2026-12-07",
+            "actual": null,
+            "predicted": 49.99
           }
         ]
       },
       "demanda_total": {
         "metrics": {
-          "mae": 15.91,
-          "mape": 15.43,
+          "mae": 16.02,
+          "mape": 15.59,
           "n": 60
         },
         "series": [
-          {
-            "fecha": "2026-10-08",
-            "actual": 121.5,
-            "predicted": 131.55
-          },
           {
             "fecha": "2026-10-09",
             "actual": 126.7,
@@ -930,6 +925,11 @@
             "fecha": "2026-12-06",
             "actual": 84.2,
             "predicted": 106.09
+          },
+          {
+            "fecha": "2026-12-07",
+            "actual": 96.4,
+            "predicted": 113.55
           }
         ]
       }

@@ -1,5 +1,4 @@
 ﻿segmento,fecha,actual,predicted,residual
-prioritaria,2026-10-14,,40.9,
 prioritaria,2026-10-15,,41.63,
 prioritaria,2026-10-16,,43.23,
 prioritaria,2026-10-17,,47.18,
@@ -59,7 +58,7 @@ prioritaria,2026-12-09,,20.03,
 prioritaria,2026-12-10,,19.13,
 prioritaria,2026-12-11,,19.45,
 prioritaria,2026-12-12,,15.04,
-usinas,2026-10-14,,35.36,
+prioritaria,2026-12-13,,12.24,
 usinas,2026-10-15,,35.71,
 usinas,2026-10-16,,32.86,
 usinas,2026-10-17,,26.08,
@@ -119,7 +118,7 @@ usinas,2026-12-09,,49.7,
 usinas,2026-12-10,,45.94,
 usinas,2026-12-11,,46.38,
 usinas,2026-12-12,,44.91,
-demanda_total,2026-10-14,126.0,134.35,-8.35
+usinas,2026-12-13,,42.65,
 demanda_total,2026-10-15,128.0,132.66,-4.66
 demanda_total,2026-10-16,123.5,134.95,-11.45
 demanda_total,2026-10-17,118.3,132.93,-14.63
@@ -179,3 +178,4 @@ demanda_total,2026-12-09,104.3,117.5,-13.2
 demanda_total,2026-12-10,106.0,120.88,-14.88
 demanda_total,2026-12-11,108.4,119.16,-10.76
 demanda_total,2026-12-12,95.2,108.75,-13.55
+demanda_total,2026-12-13,93.3,104.35,-11.05

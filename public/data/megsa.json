@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T17:56:54+00:00",
+  "generated_at": "2026-12-19T17:23:48+00:00",
   "source": "MEGSA public API (megsa.ar/api)",
   "source_date": null,
   "data": {
@@ -10,13 +10,13 @@
         "series": "NATURAL_GAS_USD",
         "seriesDescription": "futures",
         "units": "USD/MMbtu",
-        "currentPrice": 3.59,
+        "currentPrice": 3.58,
         "currentPeriod": "2026-12-18T00:00:00",
-        "previousPrice": 3.62,
+        "previousPrice": 3.63,
         "previousPeriod": null,
-        "nominalDifference": -0.03,
-        "percentageDifference": -0.83,
-        "lastUpdated": "2026-12-18T14:50:07.8450741",
+        "nominalDifference": -0.05,
+        "percentageDifference": -1.38,
+        "lastUpdated": "2026-12-18T19:50:04.3684772",
         "marketType": "Gas",
         "displayName": "NAT GAS"
       },
@@ -32,7 +32,7 @@
         "previousPeriod": null,
         "nominalDifference": 0.35,
         "percentageDifference": 0.5,
-        "lastUpdated": "2026-12-18T14:50:08.2617938",
+        "lastUpdated": "2026-12-18T19:50:04.780376",
         "marketType": "Gas",
         "displayName": "TTF GAS Fut"
       },
@@ -42,13 +42,13 @@
         "series": "BRENT_CRUDE_USD",
         "seriesDescription": "spot_price",
         "units": "USD/bbl",
-        "currentPrice": 90.11,
+        "currentPrice": 90.6,
         "currentPeriod": "2026-12-18T00:00:00",
-        "previousPrice": 89.01,
+        "previousPrice": 89.41,
         "previousPeriod": null,
-        "nominalDifference": 1.1,
-        "percentageDifference": 1.24,
-        "lastUpdated": "2026-12-18T14:50:07.4592447",
+        "nominalDifference": 1.19,
+        "percentageDifference": 1.33,
+        "lastUpdated": "2026-12-18T19:50:03.9201889",
         "marketType": "Oil",
         "displayName": "BRENT"
       },
@@ -58,13 +58,13 @@
         "series": "WTI_USD",
         "seriesDescription": "spot_price",
         "units": "USD/bbl",
-        "currentPrice": 81.66,
+        "currentPrice": 81.59,
         "currentPeriod": "2026-12-18T00:00:00",
-        "previousPrice": 81.3,
+        "previousPrice": 81.2,
         "previousPeriod": null,
-        "nominalDifference": 0.36,
-        "percentageDifference": 0.44,
-        "lastUpdated": "2026-12-18T14:50:07.0007486",
+        "nominalDifference": 0.39,
+        "percentageDifference": 0.48,
+        "lastUpdated": "2026-12-18T19:50:03.4460891",
         "marketType": "Oil",
         "displayName": "WTI"
       }
@@ -78,7 +78,7 @@
       "previousPeriod": "2026-12-16T14:26:00",
       "nominalDifference": 5.0,
       "percentageDifference": 0.303951367781155,
-      "lastUpdated": "2026-12-18T14:30:05.6398651",
+      "lastUpdated": "2026-12-18T17:30:00.5918386",
       "marketType": "Dollar",
       "displayName": "DOLAR"
     },
@@ -90,7 +90,7 @@
         "fechaUltimaModificacion": "2026-12-18T12:09:33"
       }
     ],
-    "fetched_at": "2026-12-18T17:56:54+00:00"
+    "fetched_at": "2026-12-19T17:23:48+00:00"
   },
   "errors": null
 }

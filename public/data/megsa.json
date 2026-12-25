@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T19:18:07+00:00",
+  "generated_at": "2026-12-25T19:06:06+00:00",
   "source": "MEGSA public API (megsa.ar/api)",
   "source_date": null,
   "data": {
@@ -16,7 +16,7 @@
         "previousPeriod": null,
         "nominalDifference": -0.07,
         "percentageDifference": -1.99,
-        "lastUpdated": "2026-12-24T16:10:11.2791756",
+        "lastUpdated": "2026-12-25T16:00:07.3682225",
         "marketType": "Gas",
         "displayName": "NAT GAS"
       },
@@ -26,13 +26,13 @@
         "series": "DUTCH_TTF_EUR",
         "seriesDescription": "spot_price",
         "units": "€/MWh",
-        "currentPrice": 65.41,
-        "currentPeriod": "2026-12-24T00:00:00",
-        "previousPrice": 66.2,
+        "currentPrice": 64.75,
+        "currentPeriod": "2026-12-25T00:00:00",
+        "previousPrice": 65.12,
         "previousPeriod": null,
-        "nominalDifference": -0.79,
-        "percentageDifference": -1.19,
-        "lastUpdated": "2026-12-24T16:10:11.6851926",
+        "nominalDifference": -0.37,
+        "percentageDifference": -0.57,
+        "lastUpdated": "2026-12-25T16:00:08.2748645",
         "marketType": "Gas",
         "displayName": "TTF GAS Fut"
       },
@@ -42,13 +42,13 @@
         "series": "BRENT_CRUDE_USD",
         "seriesDescription": "spot_price",
         "units": "USD/bbl",
-        "currentPrice": 90.68,
-        "currentPeriod": "2026-12-24T00:00:00",
-        "previousPrice": 90.52,
+        "currentPrice": 90.59,
+        "currentPeriod": "2026-12-25T00:00:00",
+        "previousPrice": 89.77,
         "previousPeriod": null,
-        "nominalDifference": 0.16,
-        "percentageDifference": 0.18,
-        "lastUpdated": "2026-12-24T16:10:10.86728",
+        "nominalDifference": 0.82,
+        "percentageDifference": 0.91,
+        "lastUpdated": "2026-12-25T16:00:05.6476698",
         "marketType": "Oil",
         "displayName": "BRENT"
       },
@@ -59,12 +59,12 @@
         "seriesDescription": "spot_price",
         "units": "USD/bbl",
         "currentPrice": 80.93,
-        "currentPeriod": "2026-12-24T00:00:00",
-        "previousPrice": 81.14,
+        "currentPeriod": "2026-12-25T00:00:00",
+        "previousPrice": 80.93,
         "previousPeriod": null,
-        "nominalDifference": -0.21,
-        "percentageDifference": -0.26,
-        "lastUpdated": "2026-12-24T16:10:10.4505322",
+        "nominalDifference": 0.0,
+        "percentageDifference": 0.0,
+        "lastUpdated": "2026-12-25T16:00:02.2488337",
         "marketType": "Oil",
         "displayName": "WTI"
       }
@@ -78,19 +78,12 @@
       "previousPeriod": "2026-12-18T11:21:00",
       "nominalDifference": 5.0,
       "percentageDifference": 0.30303030303030304,
-      "lastUpdated": "2026-12-24T16:00:09.8121068",
+      "lastUpdated": "2026-12-25T16:00:00.4343977",
       "marketType": "Dollar",
       "displayName": "DOLAR"
     },
-    "rondas": [
-      {
-        "id": 448.0,
-        "descripcion": "SUBASTA - PRODUCTORES EN GENERAL Y COMERCIALIZADORAS\r\nPERIODO DE ABASTECIMIENTO: 04/01/2027 al 17/01/2027\r\nFecha de Negociación: 23/12/26 de 10:00 a 10:30",
-        "publicaDesde": "2026-12-22T00:00:00",
-        "fechaUltimaModificacion": "2026-12-22T17:13:18"
-      }
-    ],
-    "fetched_at": "2026-12-24T19:18:07+00:00"
+    "rondas": [],
+    "fetched_at": "2026-12-25T19:06:06+00:00"
   },
   "errors": null
 }

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T20:23:03+00:00",
+  "generated_at": "2027-01-01T20:41:25+00:00",
   "source": "Reversión a la media del nivel (k por backtest)",
   "source_date": "2026-12-30",
   "data": {
@@ -17,91 +17,90 @@
       },
       {
         "fecha": "2027-01-01",
-        "linepack_total_est": 359.88,
-        "temp_prom": 23.1,
         "linepack_tgn_est": 133.71,
+        "temp_prom": 23.1,
         "linepack_tgs_est": 231.44
       },
       {
         "fecha": "2027-01-02",
-        "linepack_total_est": 358.75,
+        "linepack_total_est": 366.29,
         "temp_prom": 24.2,
         "linepack_tgn_est": 133.63,
         "linepack_tgs_est": 231.61
       },
       {
         "fecha": "2027-01-03",
-        "linepack_total_est": 357.79,
+        "linepack_total_est": 364.41,
         "temp_prom": 25.1,
         "linepack_tgn_est": 133.56,
         "linepack_tgs_est": 231.75
       },
       {
         "fecha": "2027-01-04",
-        "linepack_total_est": 356.98,
+        "linepack_total_est": 362.82,
         "temp_prom": 26.5,
         "linepack_tgn_est": 133.5,
         "linepack_tgs_est": 231.87
       },
       {
         "fecha": "2027-01-05",
-        "linepack_total_est": 356.29,
+        "linepack_total_est": 361.46,
         "temp_prom": 26.6,
         "linepack_tgn_est": 133.45,
         "linepack_tgs_est": 231.98
       },
       {
         "fecha": "2027-01-06",
-        "linepack_total_est": 355.7,
+        "linepack_total_est": 360.31,
         "temp_prom": 26.5,
         "linepack_tgn_est": 133.41,
         "linepack_tgs_est": 232.07
       },
       {
         "fecha": "2027-01-07",
-        "linepack_total_est": 355.2,
+        "linepack_total_est": 359.33,
         "temp_prom": 25.4,
         "linepack_tgn_est": 133.37,
         "linepack_tgs_est": 232.15
       },
       {
         "fecha": "2027-01-08",
-        "linepack_total_est": 354.78,
+        "linepack_total_est": 358.5,
         "temp_prom": 20.6,
         "linepack_tgn_est": 133.34,
         "linepack_tgs_est": 232.21
       },
       {
         "fecha": "2027-01-09",
-        "linepack_total_est": 354.42,
+        "linepack_total_est": 357.79,
         "temp_prom": 18.5,
         "linepack_tgn_est": 133.31,
         "linepack_tgs_est": 232.26
       },
       {
         "fecha": "2027-01-10",
-        "linepack_total_est": 354.11,
+        "linepack_total_est": 357.19,
         "temp_prom": 21.2,
         "linepack_tgn_est": 133.29,
         "linepack_tgs_est": 232.31
       },
       {
         "fecha": "2027-01-11",
-        "linepack_total_est": 353.85,
+        "linepack_total_est": 356.68,
         "temp_prom": 24.1,
         "linepack_tgn_est": 133.27,
         "linepack_tgs_est": 232.35
       },
       {
         "fecha": "2027-01-12",
-        "linepack_total_est": 353.63,
+        "linepack_total_est": 356.24,
         "temp_prom": 26.6,
         "linepack_tgn_est": 133.25,
         "linepack_tgs_est": 232.38
       },
       {
         "fecha": "2027-01-13",
-        "linepack_total_est": 353.44,
+        "linepack_total_est": 355.87,
         "temp_prom": 25.1,
         "linepack_tgn_est": 133.24,
         "linepack_tgs_est": 232.41
@@ -118,7 +117,7 @@
         "tgs": 0.15
       },
       "target_recent_mean": {
-        "total": 352.38,
+        "total": 353.78,
         "tgn": 133.17,
         "tgs": 232.58
       }
@@ -126,18 +125,18 @@
     "backtest": {
       "total": {
         "k": 0.15,
-        "score": 11.39,
+        "score": 11.442,
         "mae_by_horizon": {
-          "1": 5.48,
-          "3": 10.58,
-          "7": 14.03,
-          "14": 15.47
+          "1": 5.62,
+          "3": 10.6,
+          "7": 14.1,
+          "14": 15.45
         },
         "persistence_mae": {
-          "1": 5.42,
-          "3": 10.84,
-          "7": 16.39,
-          "14": 16.7
+          "1": 5.52,
+          "3": 10.88,
+          "7": 16.82,
+          "14": 16.88
         }
       },
       "tgn": {
@@ -175,8 +174,8 @@
     },
     "anchor": {
       "total": {
-        "fecha": "2026-12-31",
-        "level": 361.2
+        "fecha": "2027-01-01",
+        "level": 368.5
       },
       "tgn": {
         "fecha": "2026-12-29",

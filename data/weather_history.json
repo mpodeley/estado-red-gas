@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-31T20:17:51+00:00",
-  "source": "Open-Meteo Archive API (2024-12-24 to 2026-12-24)",
-  "source_date": "2026-12-24",
+  "generated_at": "2027-01-01T20:36:20+00:00",
+  "source": "Open-Meteo Archive API (2024-12-25 to 2026-12-25)",
+  "source_date": "2026-12-25",
   "data": [
     {
       "id": "ba",
@@ -10,12 +10,6 @@
       "lon": -58.3816,
       "region": "pampa",
       "history": [
-        {
-          "fecha": "2024-12-24",
-          "temp_max": 25.3,
-          "temp_min": 18.9,
-          "temp_prom": 22.1
-        },
         {
           "fecha": "2024-12-25",
           "temp_max": 21.5,
@@ -4395,6 +4389,12 @@
           "temp_max": 29.2,
           "temp_min": 22.5,
           "temp_prom": 25.9
+        },
+        {
+          "fecha": "2026-12-25",
+          "temp_max": 30.3,
+          "temp_min": 23.0,
+          "temp_prom": 26.6
         }
       ]
     },
@@ -4405,12 +4405,6 @@
       "lon": -60.6393,
       "region": "pampa",
       "history": [
-        {
-          "fecha": "2024-12-24",
-          "temp_max": 26.8,
-          "temp_min": 19.0,
-          "temp_prom": 22.9
-        },
         {
           "fecha": "2024-12-25",
           "temp_max": 26.1,
@@ -8790,6 +8784,12 @@
           "temp_max": 29.3,
           "temp_min": 22.2,
           "temp_prom": 25.8
+        },
+        {
+          "fecha": "2026-12-25",
+          "temp_max": 28.7,
+          "temp_min": 22.3,
+          "temp_prom": 25.5
         }
       ]
     },
@@ -8800,12 +8800,6 @@
       "lon": -64.1888,
       "region": "centro",
       "history": [
-        {
-          "fecha": "2024-12-24",
-          "temp_max": 25.2,
-          "temp_min": 18.4,
-          "temp_prom": 21.8
-        },
         {
           "fecha": "2024-12-25",
           "temp_max": 26.7,
@@ -13185,6 +13179,12 @@
           "temp_max": 28.8,
           "temp_min": 22.1,
           "temp_prom": 25.5
+        },
+        {
+          "fecha": "2026-12-25",
+          "temp_max": 31.2,
+          "temp_min": 21.7,
+          "temp_prom": 26.4
         }
       ]
     },
@@ -13195,12 +13195,6 @@
       "lon": -60.7,
       "region": "pampa",
       "history": [
-        {
-          "fecha": "2024-12-24",
-          "temp_max": 25.6,
-          "temp_min": 19.8,
-          "temp_prom": 22.7
-        },
         {
           "fecha": "2024-12-25",
           "temp_max": 25.4,
@@ -17580,6 +17574,12 @@
           "temp_max": 30.3,
           "temp_min": 23.7,
           "temp_prom": 27.0
+        },
+        {
+          "fecha": "2026-12-25",
+          "temp_max": 30.4,
+          "temp_min": 23.0,
+          "temp_prom": 26.7
         }
       ]
     },
@@ -17590,12 +17590,6 @@
       "lon": -68.8458,
       "region": "cuyo",
       "history": [
-        {
-          "fecha": "2024-12-24",
-          "temp_max": 30.4,
-          "temp_min": 20.3,
-          "temp_prom": 25.4
-        },
         {
           "fecha": "2024-12-25",
           "temp_max": 31.1,
@@ -21975,6 +21969,12 @@
           "temp_max": 29.2,
           "temp_min": 19.4,
           "temp_prom": 24.3
+        },
+        {
+          "fecha": "2026-12-25",
+          "temp_max": 34.2,
+          "temp_min": 20.8,
+          "temp_prom": 27.5
         }
       ]
     },
@@ -21985,12 +21985,6 @@
       "lon": -68.0591,
       "region": "patagonia",
       "history": [
-        {
-          "fecha": "2024-12-24",
-          "temp_max": 31.2,
-          "temp_min": 17.5,
-          "temp_prom": 24.4
-        },
         {
           "fecha": "2024-12-25",
           "temp_max": 34.0,
@@ -26370,6 +26364,12 @@
           "temp_max": 28.0,
           "temp_min": 14.9,
           "temp_prom": 21.4
+        },
+        {
+          "fecha": "2026-12-25",
+          "temp_max": 28.2,
+          "temp_min": 15.2,
+          "temp_prom": 21.7
         }
       ]
     },
@@ -26380,12 +26380,6 @@
       "lon": -62.2724,
       "region": "pampa",
       "history": [
-        {
-          "fecha": "2024-12-24",
-          "temp_max": 23.6,
-          "temp_min": 15.3,
-          "temp_prom": 19.5
-        },
         {
           "fecha": "2024-12-25",
           "temp_max": 22.4,
@@ -30765,6 +30759,12 @@
           "temp_max": 28.1,
           "temp_min": 17.7,
           "temp_prom": 22.9
+        },
+        {
+          "fecha": "2026-12-25",
+          "temp_max": 31.1,
+          "temp_min": 18.8,
+          "temp_prom": 25.0
         }
       ]
     },
@@ -30775,12 +30775,6 @@
       "lon": -71.3229,
       "region": "patagonia",
       "history": [
-        {
-          "fecha": "2024-12-24",
-          "temp_max": 26.8,
-          "temp_min": 6.4,
-          "temp_prom": 16.6
-        },
         {
           "fecha": "2024-12-25",
           "temp_max": 33.6,
@@ -35160,6 +35154,12 @@
           "temp_max": 16.4,
           "temp_min": 7.3,
           "temp_prom": 11.8
+        },
+        {
+          "fecha": "2026-12-25",
+          "temp_max": 15.0,
+          "temp_min": 7.5,
+          "temp_prom": 11.2
         }
       ]
     },
@@ -35170,12 +35170,6 @@
       "lon": -65.4117,
       "region": "noa",
       "history": [
-        {
-          "fecha": "2024-12-24",
-          "temp_max": 24.3,
-          "temp_min": 15.7,
-          "temp_prom": 20.0
-        },
         {
           "fecha": "2024-12-25",
           "temp_max": 23.0,
@@ -39555,6 +39549,12 @@
           "temp_max": 37.5,
           "temp_min": 21.4,
           "temp_prom": 29.4
+        },
+        {
+          "fecha": "2026-12-25",
+          "temp_max": 33.6,
+          "temp_min": 19.7,
+          "temp_prom": 26.6
         }
       ]
     },
@@ -39565,12 +39565,6 @@
       "lon": -65.2176,
       "region": "noa",
       "history": [
-        {
-          "fecha": "2024-12-24",
-          "temp_max": 27.9,
-          "temp_min": 20.0,
-          "temp_prom": 23.9
-        },
         {
           "fecha": "2024-12-25",
           "temp_max": 27.9,
@@ -43950,6 +43944,12 @@
           "temp_max": 37.1,
           "temp_min": 23.9,
           "temp_prom": 30.5
+        },
+        {
+          "fecha": "2026-12-25",
+          "temp_max": 33.0,
+          "temp_min": 23.7,
+          "temp_prom": 28.4
         }
       ]
     }
